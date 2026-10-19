@@ -1,5 +1,5 @@
 {
-  "checked": "2026-10-08T16:31:17.625Z",
+  "checked": "2026-10-19T09:00:36.074Z",
   "source": "https://fw.draytek.com.tw",
   "items": {
     "VigorAP%201000C": {
@@ -287,9 +287,9 @@
       "ids": [
         "v1220"
       ],
-      "version": "5.4.4.2",
-      "date": "2026-10-01",
-      "url": "https://fw.draytek.com.tw/Vigor1220/Firmware/v5.4.4.2/"
+      "version": "5.4.4.4",
+      "date": "2026-10-16",
+      "url": "https://fw.draytek.com.tw/Vigor1220/Firmware/v5.4.4.4/"
     },
     "Vigor166": {
       "ids": [
@@ -328,9 +328,9 @@
       "ids": [
         "v2763"
       ],
-      "version": "4.5.3.2",
-      "date": "2026-09-18",
-      "url": "https://fw.draytek.com.tw/Vigor2763/Firmware/v4.5.3.2/"
+      "version": "4.5.3.3",
+      "date": "2026-10-16",
+      "url": "https://fw.draytek.com.tw/Vigor2763/Firmware/v4.5.3.3/"
     },
     "Vigor2766": {
       "ids": [
@@ -354,25 +354,25 @@
         "v2865",
         "v2865l"
       ],
-      "version": "4.5.3.2",
-      "date": "2026-09-11",
-      "url": "https://fw.draytek.com.tw/Vigor2865/Firmware/v4.5.3.2/"
+      "version": "4.5.3.3",
+      "date": "2026-10-13",
+      "url": "https://fw.draytek.com.tw/Vigor2865/Firmware/v4.5.3.3/"
     },
     "Vigor2866": {
       "ids": [
         "v2866"
       ],
-      "version": "4.5.3.2",
-      "date": "2026-09-11",
-      "url": "https://fw.draytek.com.tw/Vigor2866/Firmware/v4.5.3.2/"
+      "version": "4.5.3.3",
+      "date": "2026-10-13",
+      "url": "https://fw.draytek.com.tw/Vigor2866/Firmware/v4.5.3.3/"
     },
     "Vigor2867": {
       "ids": [
         "v2867"
       ],
-      "version": "5.4.4.2",
-      "date": "2026-10-01",
-      "url": "https://fw.draytek.com.tw/Vigor2867/Firmware/v5.4.4.2/"
+      "version": "5.4.4.4",
+      "date": "2026-10-16",
+      "url": "https://fw.draytek.com.tw/Vigor2867/Firmware/v5.4.4.4/"
     },
     "Vigor2915": {
       "ids": [
@@ -411,9 +411,9 @@
       "ids": [
         "v2928"
       ],
-      "version": "5.4.4.2",
-      "date": "2026-10-01",
-      "url": "https://fw.draytek.com.tw/Vigor2928/Firmware/v5.4.4.2/"
+      "version": "5.4.4.4",
+      "date": "2026-10-16",
+      "url": "https://fw.draytek.com.tw/Vigor2928/Firmware/v5.4.4.4/"
     },
     "Vigor2952": {
       "ids": [

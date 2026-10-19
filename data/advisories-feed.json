@@ -1,7 +1,16 @@
 {
-  "checked": "2026-10-08T16:25:33.925Z",
+  "checked": "2026-10-19T09:00:37.077Z",
   "source": "https://www.draytek.co.uk/support/security-advisories",
   "items": [
+    {
+      "date": "2026-10-13",
+      "title": "Security Updates for VigorSwitch Series DSA-2026-004",
+      "cves": [],
+      "url": "https://www.draytek.co.uk/support/security-advisories/kb-advisory-vigorswitch-security-update-dsa-2026-004",
+      "families": [
+        "VigorSwitch"
+      ]
+    },
     {
       "date": "2026-08-24",
       "title": "Multiple Vulnerabilities in VigorSwitch Series",
@@ -173,13 +182,6 @@
       "title": "CSRF & DNS/DHCP/Web Attacks",
       "cves": [],
       "url": "https://www.draytek.co.uk/support/security-advisories/kb-advisory-csrf-and-dns-dhcp-web-attacks",
-      "families": []
-    },
-    {
-      "date": "2018-01-08",
-      "title": "Spectre & Meltdown CPU Vulnerabilities",
-      "cves": [],
-      "url": "https://www.draytek.co.uk/support/security-advisories/kb-advisory-meltdown-spectre",
       "families": []
     }
   ]
