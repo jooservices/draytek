@@ -1,7 +1,17 @@
 {
-  "checked": "2026-10-19T09:00:37.077Z",
+  "checked": "2026-10-26T09:03:37.494Z",
   "source": "https://www.draytek.co.uk/support/security-advisories",
   "items": [
+    {
+      "date": "2026-10-23",
+      "title": "PHP2Shell / CVE-2026-109618 and CVE-2026-109619",
+      "cves": [
+        "CVE-2026-109618",
+        "CVE-2026-109619"
+      ],
+      "url": "https://www.draytek.co.uk/support/security-advisories/kb-advisory-php2shell-oct2026",
+      "families": []
+    },
     {
       "date": "2026-10-13",
       "title": "Security Updates for VigorSwitch Series DSA-2026-004",
@@ -175,13 +185,6 @@
       "title": "XSS WUI Issue (March 2019)",
       "cves": [],
       "url": "https://www.draytek.co.uk/support/security-advisories/kb-advisory-xss-wui-issue-march-2019",
-      "families": []
-    },
-    {
-      "date": "2018-05-18",
-      "title": "CSRF & DNS/DHCP/Web Attacks",
-      "cves": [],
-      "url": "https://www.draytek.co.uk/support/security-advisories/kb-advisory-csrf-and-dns-dhcp-web-attacks",
       "families": []
     }
   ]

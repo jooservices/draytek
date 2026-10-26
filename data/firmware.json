@@ -1,5 +1,5 @@
 {
-  "checked": "2026-10-19T09:00:36.074Z",
+  "checked": "2026-10-26T09:03:36.572Z",
   "source": "https://fw.draytek.com.tw",
   "items": {
     "VigorAP%201000C": {
@@ -428,7 +428,7 @@
         "v2960"
       ],
       "version": "1.5.1.8",
-      "date": "2026-10-06",
+      "date": "2026-10-21",
       "url": "https://fw.draytek.com.tw/Vigor2960/Firmware/v1.5.1.8/"
     },
     "Vigor2962": {
