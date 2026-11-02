@@ -1,5 +1,5 @@
 {
-  "checked": "2026-10-26T09:03:36.572Z",
+  "checked": "2026-11-02T11:15:52.488Z",
   "source": "https://fw.draytek.com.tw",
   "items": {
     "VigorAP%201000C": {
@@ -355,7 +355,7 @@
         "v2865l"
       ],
       "version": "4.5.3.3",
-      "date": "2026-10-13",
+      "date": "2026-11-02",
       "url": "https://fw.draytek.com.tw/Vigor2865/Firmware/v4.5.3.3/"
     },
     "Vigor2866": {
@@ -363,7 +363,7 @@
         "v2866"
       ],
       "version": "4.5.3.3",
-      "date": "2026-10-13",
+      "date": "2026-11-02",
       "url": "https://fw.draytek.com.tw/Vigor2866/Firmware/v4.5.3.3/"
     },
     "Vigor2867": {
