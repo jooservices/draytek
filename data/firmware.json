@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-02T11:15:52.488Z",
+  "checked": "2026-11-16T11:26:36.424Z",
   "source": "https://fw.draytek.com.tw",
   "items": {
     "VigorAP%201000C": {
@@ -22,25 +22,25 @@
       "ids": [
         "ap1062c"
       ],
-      "version": "5.1.1",
-      "date": "2026-09-02",
-      "url": "https://fw.draytek.com.tw/VigorAP%201062C/Firmware/v5.1.1/"
+      "version": "5.1.2",
+      "date": "2026-11-10",
+      "url": "https://fw.draytek.com.tw/VigorAP%201062C/Firmware/v5.1.2/"
     },
     "VigorAP%201070C": {
       "ids": [
         "ap1070c"
       ],
-      "version": "5.1.1",
-      "date": "2026-09-02",
-      "url": "https://fw.draytek.com.tw/VigorAP%201070C/Firmware/v5.1.1/"
+      "version": "5.1.2",
+      "date": "2026-11-10",
+      "url": "https://fw.draytek.com.tw/VigorAP%201070C/Firmware/v5.1.2/"
     },
     "VigorAP%20805": {
       "ids": [
         "ap805"
       ],
-      "version": "5.1.1",
-      "date": "2026-07-08",
-      "url": "https://fw.draytek.com.tw/VigorAP%20805/Firmware/v5.1.1/"
+      "version": "5.1.2",
+      "date": "2026-11-10",
+      "url": "https://fw.draytek.com.tw/VigorAP%20805/Firmware/v5.1.2/"
     },
     "VigorAP%20903": {
       "ids": [
@@ -54,9 +54,9 @@
       "ids": [
         "ap905"
       ],
-      "version": "5.1.1",
-      "date": "2026-07-08",
-      "url": "https://fw.draytek.com.tw/VigorAP%20905/Firmware/v5.1.1/"
+      "version": "5.1.2",
+      "date": "2026-11-10",
+      "url": "https://fw.draytek.com.tw/VigorAP%20905/Firmware/v5.1.2/"
     },
     "VigorAP%20906": {
       "ids": [
@@ -103,9 +103,9 @@
       "ids": [
         "ap962c"
       ],
-      "version": "5.1.1",
-      "date": "2026-07-08",
-      "url": "https://fw.draytek.com.tw/VigorAP%20962C/Firmware/v5.1.1/"
+      "version": "5.1.2",
+      "date": "2026-11-10",
+      "url": "https://fw.draytek.com.tw/VigorAP%20962C/Firmware/v5.1.2/"
     },
     "VigorSwitch%20FX2120": {
       "ids": [
