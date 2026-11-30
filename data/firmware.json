@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-23T12:50:37.518Z",
+  "checked": "2026-11-30T13:48:38.086Z",
   "source": "https://fw.draytek.com.tw",
   "items": {
     "VigorAP%201000C": {
@@ -303,9 +303,9 @@
       "ids": [
         "v167"
       ],
-      "version": "5.2.9",
-      "date": "2026-07-20",
-      "url": "https://fw.draytek.com.tw/Vigor167/Firmware/v5.2.9/"
+      "version": "5.4.0",
+      "date": "2026-11-23",
+      "url": "https://fw.draytek.com.tw/Vigor167/Firmware/v5.4.0/"
     },
     "Vigor180": {
       "ids": [
@@ -435,10 +435,10 @@
       "ids": [
         "v2962"
       ],
-      "version": "4.4.6.3",
+      "version": "4.4.6.4",
       "stable": "4.4.5.3",
-      "date": "2026-09-30",
-      "url": "https://fw.draytek.com.tw/Vigor2962/Firmware/v4.4.6.3/"
+      "date": "2026-11-24",
+      "url": "https://fw.draytek.com.tw/Vigor2962/Firmware/v4.4.6.4/"
     },
     "Vigor300B": {
       "ids": [
@@ -468,19 +468,19 @@
       "ids": [
         "v3910"
       ],
-      "version": "4.4.6.3",
+      "version": "4.4.6.4",
       "stable": "4.4.5.3",
-      "date": "2026-09-30",
-      "url": "https://fw.draytek.com.tw/Vigor3910/Firmware/v4.4.6.3/"
+      "date": "2026-11-24",
+      "url": "https://fw.draytek.com.tw/Vigor3910/Firmware/v4.4.6.4/"
     },
     "Vigor3912": {
       "ids": [
         "v3912"
       ],
-      "version": "4.4.6.3",
+      "version": "4.4.6.4",
       "stable": "4.4.5.3",
-      "date": "2026-09-30",
-      "url": "https://fw.draytek.com.tw/Vigor3912/Firmware/v4.4.6.3/"
+      "date": "2026-11-24",
+      "url": "https://fw.draytek.com.tw/Vigor3912/Firmware/v4.4.6.4/"
     },
     "Vigor%20C410": {
       "ids": [
